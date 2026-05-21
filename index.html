@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeIntern | The Modern Standard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg top-glow"></div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/Wenexa-logo.png" alt="WeIntern Logo" class="brand-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#contact" class="nav-link">Apply Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#contact" class="mobile-link">Apply Now</a>
+        </div>
+    </div>
+
+    <main>
+        <section id="hero" class="hero reveal">
+            <div class="hero-content">
+                <div class="badge">🚀 Modern Startup Standard</div>
+                <h1 class="gradient-text">Build Better Software. <br>Faster.</h1>
+                <p>A high-performance, responsive layout designed for optimal user experience and seamless integration across all your devices.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#features" class="btn btn-secondary">Explore Features</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Everything you need.</h2>
+                    <p>Powerful features wrapped in an elegant, responsive design.</p>
+                </div>
+                <div class="grid-layout">
+                    <div class="feature-card reveal" style="transition-delay: 100ms;">
+                        <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>Fully Responsive</h3>
+                        <p>Flawless scaling across mobile, tablet, and desktop breakpoints. Experience perfect layouts everywhere.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 200ms;">
+                        <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Smooth Animations</h3>
+                        <p>Hardware-accelerated micro-interactions and scroll-reveals that bring your UI to life.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 300ms;">
+                        <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Client Validation</h3>
+                        <p>Robust, immediate feedback on forms ensuring data integrity before it even leaves the browser.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 400ms;">
+                        <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Lightning Fast</h3>
+                        <p>Optimized assets and modern CSS ensure sub-second load times and silky smooth scrolling.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 500ms;">
+                        <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>CSS Grid Built</h3>
+                        <p>Modern two-dimensional layouts using CSS Grid, completely eliminating legacy float-based designs.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 600ms;">
+                        <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3>Premium Aesthetic</h3>
+                        <p>Curated colors, glassmorphism, and deep dark-mode design inspired by top tech startups.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="glow-bg bottom-glow"></div>
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h2>Ready to join us?</h2>
+                        <p>Submit your application today. We are always looking for exceptional talent to build the future of software.</p>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>careers@weintern.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Global Remote</span>
+                        </div>
+                    </div>
+                    <div class="form-wrapper reveal" style="transition-delay: 200ms;">
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Jane Doe" autocomplete="name">
+                                <small class="error-msg"><i class="fa-solid fa-circle-exclamation"></i> <span></span></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="jane@example.com" autocomplete="email">
+                                <small class="error-msg"><i class="fa-solid fa-circle-exclamation"></i> <span></span></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="domain">Area of Interest</label>
+                                <select id="domain">
+                                    <option value="" disabled selected>Select a domain</option>
+                                    <option value="frontend">Frontend Development</option>
+                                    <option value="backend">Backend Development</option>
+                                    <option value="design">UI/UX Design</option>
+                                    <option value="marketing">Marketing</option>
+                                </select>
+                                <small class="error-msg"><i class="fa-solid fa-circle-exclamation"></i> <span></span></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Why WeIntern?</label>
+                                <div class="textarea-wrapper">
+                                    <textarea id="message" rows="4" placeholder="Tell us about your passion..." maxlength="500"></textarea>
+                                    <div class="char-count"><span>0</span>/500</div>
+                                </div>
+                                <small class="error-msg"><i class="fa-solid fa-circle-exclamation"></i> <span></span></small>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                <span class="btn-text">Submit Application</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span class="spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                        
+                        <div id="successMessage" class="hidden">
+                            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <h3>Application Received!</h3>
+                            <p>We've successfully received your details. Our team will reach out to you within 48 hours.</p>
+                            <button class="btn btn-secondary reset-btn" onclick="resetForm()">Submit Another</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/Wenexa-logo.png" alt="WeIntern Logo" class="brand-logo-footer">
+                </div>
+                <p>&copy; 2026 WeIntern Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
